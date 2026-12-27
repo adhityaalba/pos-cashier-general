@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Meja Kasir · Adi POS</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <strong>Adi POS <span>/ Meja kasir</span></strong>
+      <div>
+        <span id="branch"></span> <button id="logout" hidden>Keluar</button>
+      </div>
+    </header>
+    <main>
+      <p id="notice" role="status" aria-live="polite"></p>
+      <section id="login" hidden>
+        <h1>Masuk kasir</h1>
+        <form>
+          <label>Kode usaha<input name="businessCode" placeholder="KL-1" required /></label>
+          <label
+            >Email kasir<input
+              name="email"
+              type="email"
+              required
+              autocomplete="username" /></label
+          ><label
+            >Kata sandi<input
+              name="password"
+              type="password"
+              required
+              autocomplete="current-password" /></label
+          ><button>Masuk</button>
+        </form>
+      </section>
+      <section id="counter" hidden>
+        <div class="heading">
+          <h1>Penjualan</h1>
+          <button id="refresh">Muat ulang katalog</button>
+        </div>
+        <div class="columns">
+          <article>
+            <h2>Katalog cabang</h2>
+            <div id="products"></div>
+          </article>
+          <article>
+            <h2>Nota berjalan</h2>
+            <div id="cart"></div>
+            <div class="total">Total <strong id="total"></strong></div>
+            <button id="pay">Terima tunai</button>
+          </article>
+        </div>
+        <details id="history">
+          <summary>Nota terakhir saya</summary>
+          <div id="recent"></div>
+        </details>
+      </section>
+      <section id="receipt" hidden>
+        <h2>Bukti pembayaran tunai</h2>
+        <div id="slip"></div>
+        <button id="print">Cetak struk</button
+        ><button id="next">Penjualan baru</button>
+      </section>
+    </main>
+  </body>
+</html>

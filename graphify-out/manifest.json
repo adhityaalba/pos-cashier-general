@@ -1,0 +1,38 @@
+{
+  "package.json": {
+    "mtime": 1797602324.9162717,
+    "seen": 1797612896.2462668,
+    "ast_hash": "fae0e344320041642cfcc32648412936",
+    "semantic_hash": ""
+  },
+  "public/app.js": {
+    "mtime": 1797603228.1568637,
+    "seen": 1797612896.24627,
+    "ast_hash": "4bd1a362e3daa195d050b9aff2f5e526",
+    "semantic_hash": ""
+  },
+  "server.mjs": {
+    "mtime": 1797602324.9139295,
+    "seen": 1797612896.246271,
+    "ast_hash": "7ef6b42888badcd6f3d3527ca5e1d364",
+    "semantic_hash": ""
+  },
+  "public/index.html": {
+    "mtime": 1797602324.9447417,
+    "seen": 1797612896.246272,
+    "ast_hash": "353e72e3546babb060e087f838ab335f",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1797612918.5456543,
+    "seen": 1797614311.96881,
+    "ast_hash": "35166cdb0cee1b1fb6e9ba76c9d68ab8",
+    "semantic_hash": ""
+  },
+  "package-lock.json": {
+    "mtime": 1797602176.064355,
+    "seen": 1797612896.246272,
+    "ast_hash": "80124faf67458a7ec89df05d64a2bb53",
+    "semantic_hash": ""
+  }
+}

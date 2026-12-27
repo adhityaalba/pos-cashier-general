@@ -1,0 +1,164 @@
+:root {
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+  color: #182f32;
+  background: #f5f7f3;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+header,
+.heading,
+.total,
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+header {
+  padding: 18px clamp(16px, 5vw, 80px);
+  background: #193e3c;
+  color: white;
+}
+header strong {
+  font-size: 21px;
+}
+header span {
+  font-weight: 400;
+}
+main {
+  max-width: 1120px;
+  margin: auto;
+  padding: 22px clamp(16px, 4vw, 48px);
+}
+h1 {
+  font:
+    500 clamp(38px, 5vw, 60px)/1.1 Georgia,
+    serif;
+  margin: 18px 0 24px;
+}
+h2 {
+  font-size: 21px;
+  margin: 0 0 20px;
+}
+.columns {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 20px;
+}
+article,
+#receipt,
+#login {
+  background: white;
+  border: 1px solid #dce3de;
+  border-radius: 16px;
+  padding: 24px;
+  align-self: start;
+}
+#login,
+#receipt {
+  max-width: 540px;
+  margin: 5vh auto;
+}
+.row {
+  padding: 12px 0;
+  border-bottom: 1px solid #e1e7df;
+}
+.row span {
+  display: block;
+}
+input,
+button {
+  font: inherit;
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+input {
+  border: 1px solid #afbbb2;
+  width: 100%;
+}
+button {
+  background: #166951;
+  color: white;
+  font-weight: 650;
+  border: 0;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+#refresh,
+#next,
+#logout,
+.row button {
+  background: #e3eee7;
+  color: #1b5649;
+}
+label {
+  display: grid;
+  gap: 5px;
+  margin: 16px 0;
+}
+.total {
+  margin: 24px 0;
+  font-size: 22px;
+}
+#pay {
+  width: 100%;
+}
+#notice:empty {
+  display: none;
+}
+#notice {
+  background: #fff0da;
+  padding: 12px;
+  border-radius: 8px;
+}
+#slip p {
+  overflow-wrap: anywhere;
+}
+#receipt button {
+  margin: 10px 5px 0 0;
+}
+@media (max-width: 680px) {
+  .columns {
+    grid-template-columns: 1fr;
+  }
+  .heading {
+    align-items: start;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+  }
+  header {
+    flex-wrap: wrap;
+  }
+}
+@media print {
+  header,
+  #counter,
+  #login,
+  button,
+  #notice {
+    display: none !important;
+  }
+  #receipt {
+    margin: 0;
+    border: 0;
+  }
+}
+
+#history {
+  margin: 20px 0;
+  padding: 16px 20px;
+  border: 1px solid #dce3de;
+  border-radius: 12px;
+  background: white;
+}
+summary {
+  cursor: pointer;
+  font-weight: 650;
+}
